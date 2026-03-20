@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const nav = document.querySelector('.nav');
     
     if (burger && navContainer) {
+        
         burger.addEventListener('click', function() {
             burger.classList.toggle('active');
             navContainer.classList.toggle('active');

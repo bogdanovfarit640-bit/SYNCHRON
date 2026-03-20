@@ -36,9 +36,9 @@ document.addEventListener('DOMContentLoaded', function() {
             type: 'gallery',
             cover: 'assets/img/пост/103.png',
             items: [
-                { type: 'image', src: 'assets/img/пост/101.png' },
-                { type: 'image', src: 'assets/img/пост/102.png' },
-                { type: 'image', src: 'assets/img/пост/103.png' }
+                { type: 'image', src: 'assets/img/свадебное-фото/1.png' },
+                { type: 'image', src: 'assets/img/свадебное-фото/2.png' },
+                { type: 'image', src: 'assets/img/свадебное-фото/3.png' }
             ]
         },
         personal: {
@@ -83,6 +83,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 { type: 'video', src: 'assets/video/1.mov', thumbnail: 'assets/video/3.png', title: 'Фильм 1' },
                 { type: 'video', src: 'assets/video/1.mov', thumbnail: 'assets/video/4.png', title: 'Фильм 2' },
                 { type: 'video', src: 'assets/video/1.mov', thumbnail: 'assets/video/5.png', title: 'Фильм 3' },
+                { type: 'video', src: 'assets/video/1.mov', thumbnail: 'assets/video/6.png', title: 'Фильм 4' },
+              
             ]
         },
         reportage: {
@@ -93,7 +95,8 @@ document.addEventListener('DOMContentLoaded', function() {
             type: 'videos',
             cover: 'assets/img/пост/105.png',
             items: [
-                { type: 'video', src: 'assets/video/portfolio/report1.mp4', thumbnail: 'assets/img/пост/101.png', title: 'Репортаж 1' }
+                { type: 'video', src: 'assets/video/portfolio/report1.mp4', thumbnail: 'assets/video/1.png', title: 'Репортаж 1' }
+
             ]
         },
         marketing: {
@@ -104,7 +107,7 @@ document.addEventListener('DOMContentLoaded', function() {
             type: 'videos',
             cover: 'assets/img/пост/110.png',
             items: [
-                { type: 'video', src: 'assets/video/portfolio/marketing1.mp4', thumbnail: 'assets/img/пост/101.png', title: 'Ролик 1' }
+                { type: 'video', src: 'assets/video/5.mov', thumbnail: 'assets/video/8.png', title: 'Ролик 1' }
             ]
         },
         podcast: {
